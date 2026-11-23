@@ -21,7 +21,7 @@
  * @author Mark Nielsen
  */
 
-$plugin->version   = 2026091500;
+$plugin->version   = 2026112300;
 $plugin->requires  = 2025100600;
 $plugin->component = 'local_mr';
 $plugin->release   = '5.1.4';
